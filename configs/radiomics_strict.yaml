@@ -1,0 +1,23 @@
+setting:
+  binWidth: 25
+  resampledPixelSpacing: null
+  interpolator: 'sitkBSpline'
+  correctMask: true
+  label: 1
+  normalize: false
+  geometryTolerance: 1e-6
+
+imageType:
+  Original: {}
+  Wavelet: {}
+  LoG:
+    sigma: [0.5, 1.0, 1.5, 2.0, 2.5, 3.0]
+
+featureClass:
+  shape:
+  firstorder:
+  glcm:
+  gldm:
+  glrlm:
+  glszm:
+  ngtdm:
